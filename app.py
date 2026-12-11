@@ -5,7 +5,7 @@ song=input("what song do you want to play? ")
 if song=="Final Duet":
     pygame.mixer.music.load("Final Duet.mp3")
     pygame.mixer.music.play()
-    pygame.time.wait(132000)
+    pygame.time.wait(20000)
     screen=pygame.display.set_mode(size=(1000,1000))
     image=pygame
     while pygame.mixer.music.get_busy():
