@@ -12,5 +12,6 @@ if song=="Final Duet":
         pygame.image.load("Final Duet.jpg")
         pygame.display.flip()
 for event in pygame.mixer:
-    if event.type == pygame.K_SPACE:
-        pygame.mixer.music.pause()
+    if event.type == pygame.KEYDOWN:
+        if event.type == pygame.K_SPACE:
+            pygame.mixer.pause()
